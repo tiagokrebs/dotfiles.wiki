@@ -3,12 +3,8 @@
 ### Platforms
 
 - Data Streaming
-  - [[DTS doc 1|doc1]]
-  - [[doc2]]
-  - [[toc]]
+  - [[DTS doc 1|data_streaming_doc1]]
+  - [[DTS doc 2|data_streaming_]]
 
 - Metrics
-  - [[doc1]]
-  - [[toc]]
-
-- [[Footer]]
+  - [[Metrics doc 1|metrics_doc1]]
