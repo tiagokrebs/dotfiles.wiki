@@ -1,19 +1,14 @@
 <details>
-  <summary>Click me</summary>
+  <summary><b>Pages<b></summary>
   
-  ### Heading
-  1. Foo
-  2. Bar
-     * Baz
-     * Qux
-  3. [docs](./docs/)
+  * Foo
+  * Bar
+    * Baz
+    * Quxx
+  * [docs](./docs/)
+    * [Data Streaming](./docs/data_streaming/)
+    * [Metrics](./docs/metrics/)
 
-  ### Some Code
-  ```js
-  function logSomething(something) {
-    console.log('Something', something);
-  }
-  ```
 </details>
 
  <details>
