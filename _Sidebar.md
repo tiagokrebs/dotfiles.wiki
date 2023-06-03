@@ -8,39 +8,19 @@
   * [docs](./docs/)
     * Data Streaming
         * [[doc1.md|doc1]]
-
 </details>
 
- <details>
-  <summary><b><u>Top Level Toggle</u></b></summary>
 
-  <p>
-          Great, Top Layer summary text working fine.
-  </p>
+<details>
+  <summary>Click for Answer</summary>
+    ```{r, echo=FALSE, eval=TRUE}
+    hist(1:10)
+    ```
+</details> 
 
-  *   <details>
-      <summary><b>Mid Toggle</b></summary>
 
-      <p>
-          Great, Middle Layer summary text working fine.
-      </p>
-
-      * <details>
-        <summary><b><i>Inner Toggle 1</i></b></summary>
-
-        <p>
-          Great, Inner Layer summary text working fine.
-        </p>
-
-      </details>
-
-      * <details>
-        <summary><b><i>Inner Toggle 2 - should not show up when Mid Toggle is collapsed :(</i></b></summary>
-
-        <p>
-          Great, Inner Layer summary text working fine.
-        </p>
-
-      </details>
-  </details>
-  </details>
+<details open><summary>Hello</summary><blockquote>
+  <detail><summary>World</summary><blockquote>
+    :smile:
+  </blockquote></details>
+</blockquote></details>
