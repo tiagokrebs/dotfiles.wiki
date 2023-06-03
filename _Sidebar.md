@@ -1,21 +1,10 @@
-<details>
-<summary><b><u>Home</u></b></summary>
+- [Home](Home)
 
-* <details>
-  <summary><b><u>Platforms</u></b></summary>
+### Platforms
 
-  * <details>
-    <summary>Data Streaming</summary>
-    <a href="platforms/data_streaming/doc1.md">Doc 1</a>
-    <a href="platforms/data_streaming/doc2.md">Doc 2</a>
-    <a href="platforms/data_streaming/toc.md">Table of Contents</a>
-  </details>
+- Data Streaming
+  - [Doc 1](platforms/data_streaming/doc1)
+  - [Doc 2](platforms/data_streaming/doc2)
 
-  * <details>
-    <summary>Metrics</summary>
-    <a href="platforms/metrics/doc1.md">Doc 1</a>
-    <a href="platforms/metrics/toc.md">Table of Contents</a>
-  </details>
-
-</details>
-</details>
+- Metrics
+  - [Doc 1](platforms/metrics/doc1)
