@@ -6,6 +6,7 @@
   2. Bar
      * Baz
      * Qux
+  3. [docs](./docs/)
 
   ### Some Code
   ```js
