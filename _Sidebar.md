@@ -6,8 +6,8 @@
     * Baz
     * Quxx
   * [docs](./docs/)
-    * [Data Streaming](./docs/data_streaming/)
-    * [Metrics](./docs/metrics/)
+    * Data Streaming
+        * [Data Streaming](./docs/data_streaming/dts.md)
 
 </details>
 
