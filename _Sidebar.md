@@ -2,5 +2,5 @@
   <summary><b>Pages<b></summary>
   
   * docs
-    * [Data Streaming](./docs/data_streaming/)
+    * [[data_streaming.md|Data Streaming]]
 </details>
