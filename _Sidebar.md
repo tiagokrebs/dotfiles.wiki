@@ -7,7 +7,7 @@
     * Quxx
   * [docs](./docs/)
     * Data Streaming
-        * [Data Streaming](./docs/data_streaming/dts.md)
+        * [doc 1](./docs/data_streaming/doc1.md)
 
 </details>
 
