@@ -3,7 +3,7 @@
 ### Platforms
 
 - Data Streaming
-  - [[doc1]]
+  - [[doc1|DTS doc 1]]
   - [[doc2]]
   - [[toc]]
 
