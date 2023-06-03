@@ -1,3 +1,3 @@
 Welcome to the dotfiles wiki!
 
-[docs](./docs/)
+* [Data Streaming](./platforms/data_streaming/)
