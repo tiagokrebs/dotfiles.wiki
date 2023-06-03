@@ -1,3 +1,3 @@
 # DTS Home
 
-[[doc1|DTS Doc1]]
+[[DTS Doc1|doc1]]
