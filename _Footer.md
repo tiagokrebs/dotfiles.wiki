@@ -1,1 +1,2 @@
-meh
+Slack Channel
+Emails
