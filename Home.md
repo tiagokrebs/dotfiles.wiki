@@ -1,3 +1,3 @@
 Welcome to the dotfiles wiki!
 
-* [Data Streaming](./platforms/data_streaming/)
+* [Data Streaming](https://github.com/tiagokrebs/dotfiles/wiki/doc1)
